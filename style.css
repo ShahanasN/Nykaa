@@ -1,0 +1,255 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    /* outline: 1px solid red; */
+}
+
+  /* overflow: hidden; */
+
+.custom-navbar {
+    position: absolute;
+    margin-top: 20px;
+    margin-right: 5px;
+    height: 70px;
+    font-family: Arial, Helvetica, sans-serif;
+    border-bottom: 1px solid #ddd;
+    width: 100%;
+    overflow: visible;
+
+    height: 70px;
+
+
+    width: 100%;
+    left: 0;
+    right: 0;
+}
+
+.brand-logo img {
+    width: 60px;
+    height: 60px;
+}
+
+
+.categories {
+    display: flex;
+    /* margin-right: 150px; */
+    /* padding-top: 15px; */
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    margin-right: 0;
+}
+
+.categories a {
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    color: rgb(66, 62, 69);
+    padding-left: 20px;
+}
+
+.search-box {
+    position: relative;
+    width: 250px;
+}
+
+.search-box i {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #777;
+    font-size: 14px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 10px 10px 10px 38px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    outline: none;
+    background-color: #e3e0e0;
+}
+
+button {
+    background-color: rgb(240, 39, 109);
+    color: white;
+    font-weight: 600;
+    margin-left: 10px;
+    border-radius: 8px;
+    width: 80px;
+    height: 40px;
+}
+
+.cart {
+    margin-left: 10px;
+}
+
+.cart i {
+    font-size: 20px;
+}
+
+.higher-nav {
+    height: 30px;
+    background-color: rgb(85, 8, 66);
+}
+
+.heading {
+    color: white;
+    font-family: Arial, sans-serif;
+    align-items: center;
+    font-size: 12px;
+    /* padding: 5px 150px; */
+
+    padding: 5px 20px;
+}
+
+.heading i:first-of-type{
+    margin-left: 250px;
+}
+
+.lower-nav {
+    display: flex;
+    height: 110px;
+    background-color: white;
+    border-bottom: 1px solid #ddd;
+    box-shadow: 0 20px 5px rgba(0, 0, 0, 0.08);
+    padding-top: 60px;
+    /* padding-left: 80px; */
+    justify-content: center;
+
+
+    padding-left: 20px;
+    flex-wrap: wrap;
+}
+
+
+li {
+    text-decoration: none;
+    color: gray;
+    padding-top: 10px;
+    padding: 15px;
+    font-size: 12px;
+    font-family: Arial, sans-serif;
+}
+
+@media (max-width: 576px) {
+    .categories a {
+        font-size: 8px;
+    }
+
+    .search-box i {
+        font-size: 10px;
+    }
+}
+
+.hero-section {
+    margin-top: 10px;
+}
+
+.title-section {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.title-section h1 {
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.title-section span {
+    color: gray;
+    font-size: 18px;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 8%;
+    padding-top: 125px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: rgba(0, 0, 0, 0.5);
+    /* background-color: white; */
+    border-radius: 50%;
+    padding-bottom: 20px;
+}
+
+.carousel-control-prev:hover .carousel-control-prev-icon,
+.carousel-control-next:hover .carousel-control-next-icon {
+    /* background-color: rgba(0, 0, 0, 0.08); */
+    background-color: white;
+}
+
+#heroCarousel {
+    max-width: 95%;
+    margin: 0 auto;
+}
+
+.content-section {
+    background-color: white;
+    height: 150px;
+}
+
+.second-carousel img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+}
+
+.categories-section {
+    background-color: white;
+    height: 200px;
+}
+
+.category-carousel img {
+    /* width: 100%; */
+    /* height: auto; */
+    /* display: block; */
+
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    margin: auto;
+}
+
+.category-carousel .row {
+    flex-wrap: wrap;
+}
+
+.carousel-item .col {
+    padding: 5px;
+}
+
+.deals-section {
+    width: 100%;
+}
+
+.deals-section img {
+    width: 100%;
+    display: block;
+}
+
+.limited-deals{
+    text-align: center;
+}
+
+.limited-deals img{
+    width: 400px;
+    height: 200px;
+    gap: 5px;
+    border-radius: 10px;
+} 
